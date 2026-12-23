@@ -45,6 +45,7 @@ A curated list of awesome AI powered design tools including but not limited to w
 - [Pixverse](https://app.pixverse.ai/onboard) - AI video platform
 - [Pika](https://pika.art/about) - AI video creator
 - [Hunyuan](https://aivideo.hunyuan.tencent.com/) - Tencent's video model
+- [MakeAIVideo](https://makeaivideo.ai/) - AI video generator for turning prompts and scripts into short-form marketing and social videos
 
 ## AI Design Communities
 - [pxpop](https://www.pxpop.com) - Dribbble for AI-assisted graphic designers
