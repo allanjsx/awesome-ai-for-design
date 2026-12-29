@@ -40,6 +40,7 @@ A curated list of awesome AI powered design tools including but not limited to w
 - [KlingAI(可灵)](https://www.klingai.com/global/) - AI Video creative studio
 - [RunwayML](https://runwayml.com/) - Short film AI generator
 - [PopcornAI](https://popcornai.art/) - AI video and image generator for short-form creative, launch visuals, and campaign-ready brand content
+- [LobbyClip](https://www.lobbyclip.com/) - Paired-photo duo clips for friends, couples or pets, with paid video generation and separate free photo-layout PNG downloads.
 - [Luma Labs](https://lumalabs.ai/) - Multimodal AI video generator
 - [Genmo Mochi](https://www.genmo.ai/) - Open source video generation model
 - [Pixverse](https://app.pixverse.ai/onboard) - AI video platform
